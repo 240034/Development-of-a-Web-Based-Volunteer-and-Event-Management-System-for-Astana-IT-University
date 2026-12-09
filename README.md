@@ -1,5 +1,5 @@
 **Title:** 
-Development of a Web-Based Volunteer and Event Management System for Astana IT University: Recruitment, Intelligent Matching, and Activity Coordination
+Development of a Web-Based Volunteer and Event Management System for Astana IT University
 
 **Members:** 
 Aitkali Ayazhan (SE-2424) - [Frontend & Database developer]
