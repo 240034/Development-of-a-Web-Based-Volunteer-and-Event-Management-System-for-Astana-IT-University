@@ -1,0 +1,9 @@
+fastapi>=0.115
+uvicorn[standard]
+psycopg[binary]>=3.2
+python-dotenv
+email-validator
+pwdlib[argon2]
+PyJWT>=2.10
+httpx
+pytest
