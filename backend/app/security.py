@@ -1,3 +1,5 @@
+from typing import Annotated
+
 import jwt
 from fastapi import Depends, HTTPException
 from fastapi.security import HTTPBearer
@@ -29,3 +31,15 @@ def current(db: DB, auth=Depends(HTTPBearer(auto_error=False))):
     if not user:
         raise HTTPException(401, "Account unavailable")
     return user
+
+
+def require(role):
+    def check(user=Depends(current)):
+        if user["role"] != role:
+            raise HTTPException(403, "Insufficient permissions")
+        return user
+
+    return check
+
+
+Volunteer = Annotated[dict, Depends(require("volunteer"))]

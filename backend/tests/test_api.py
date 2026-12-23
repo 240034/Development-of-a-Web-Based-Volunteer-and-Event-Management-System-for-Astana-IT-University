@@ -40,5 +40,6 @@ def test_volunteer_workflow():
                 client.get("/api/auth/me", headers=headers).json()["role"]
                 == "volunteer"
             )
+            assert client.get("/api/admin/me", headers=headers).status_code == 403
         finally:
             db.execute("DELETE FROM users WHERE id=%s AND email=%s", (uid, email))
