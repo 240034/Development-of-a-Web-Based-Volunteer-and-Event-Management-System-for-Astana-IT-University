@@ -9,6 +9,7 @@ from app.routers import (
     catalogs,
     decisions,
     events,
+    matching,
     volunteers,
 )
 
@@ -35,3 +36,4 @@ app.include_router(catalogs.router)
 app.include_router(events.router)
 app.include_router(applications.router)
 app.include_router(decisions.router)
+app.include_router(matching.router)
