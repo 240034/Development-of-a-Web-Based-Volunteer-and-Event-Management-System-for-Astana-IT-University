@@ -1,0 +1,33 @@
+
+:root {
+    --purple-dark: #4D1F91;
+    --purple: #6422B7;
+    --purple-light: #EEE4FA;
+    --background: #F7F1FC;
+    --yellow: #FFCA3A;
+    --white: #FFFFFF;
+    --text: #302344;
+    --text-muted: #81758F;
+    --border: #E5DCEC;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text);
+}
+
+button,
+input {
+    font: inherit;
+}
+
+a {
+    color: var(--purple);
+    text-decoration: none;
+}
