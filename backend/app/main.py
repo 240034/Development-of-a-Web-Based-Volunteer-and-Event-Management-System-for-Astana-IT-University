@@ -2,7 +2,15 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.database import DB
-from app.routers import access, applications, auth, catalogs, events, volunteers
+from app.routers import (
+    access,
+    applications,
+    auth,
+    catalogs,
+    decisions,
+    events,
+    volunteers,
+)
 
 app = FastAPI(title="evma API")
 app.add_middleware(
@@ -26,3 +34,4 @@ app.include_router(catalogs.router)
 
 app.include_router(events.router)
 app.include_router(applications.router)
+app.include_router(decisions.router)
