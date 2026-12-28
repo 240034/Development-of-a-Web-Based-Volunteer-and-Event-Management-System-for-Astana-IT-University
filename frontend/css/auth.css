@@ -1,0 +1,317 @@
+
+.auth-page {
+    min-height: 100vh;
+    background: var(--background);
+}
+
+.auth-container {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.auth-brand {
+    background: var(--purple-dark);
+    color: var(--white);
+    padding: 48px 56px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.logo {
+    color: var(--white);
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.brand-message {
+    max-width: 480px;
+}
+
+.brand-message h1 {
+    font-size: clamp(36px, 4vw, 58px);
+    line-height: 1.12;
+    margin-bottom: 22px;
+}
+
+.brand-message p {
+    color: #E2D5F4;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.university-name {
+    color: #D8C9EA;
+    font-size: 14px;
+}
+
+.auth-form-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.auth-form-wrapper {
+    width: 100%;
+    max-width: 420px;
+}
+
+.auth-form-wrapper h2 {
+    color: var(--purple-dark);
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.auth-subtitle {
+    color: var(--text-muted);
+    margin-bottom: 36px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 15px 16px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--white);
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: var(--purple);
+}
+
+.auth-button {
+    width: 100%;
+    padding: 16px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 10px;
+    background: var(--yellow);
+    color: var(--purple-dark);
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.auth-button:hover {
+    filter: brightness(0.96);
+    transform: translateY(-1px);
+}
+
+.auth-switch {
+    margin-top: 24px;
+    text-align: center;
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.auth-switch a {
+    font-weight: 700;
+}
+
+/* Login responsive styles */
+
+@media (max-width: 768px) {
+    .auth-container {
+        grid-template-columns: 1fr;
+    }
+
+    .auth-brand {
+        min-height: 260px;
+        padding: 28px;
+    }
+
+    .brand-message h1 {
+        font-size: 34px;
+    }
+
+    .university-name {
+        margin-top: 30px;
+    }
+
+    .auth-form-section {
+        padding: 48px 24px;
+    }
+}
+
+
+/* Registration page */
+
+.register-page {
+    min-height: 100vh;
+    background: var(--purple-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+}
+
+.register-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.register-card {
+    width: 100%;
+    max-width: 450px;
+    background: var(--white);
+    padding: 26px 34px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(25, 10, 50, 0.16);
+}
+
+.register-logo {
+    display: block;
+    width: fit-content;
+    margin: 0 auto 17px;
+    color: var(--purple);
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.register-card h1 {
+    color: var(--purple-dark);
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 7px;
+}
+
+.register-subtitle {
+    color: var(--text-muted);
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.register-card .form-group {
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+.register-card .form-group label {
+    font-size: 14px;
+}
+
+.register-card .form-group input {
+    padding: 11px 13px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.register-card .auth-button {
+    padding: 13px;
+    margin-top: 5px;
+}
+
+.consent-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    margin: 13px 0;
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.4;
+    cursor: pointer;
+}
+
+.consent-label input {
+    margin-top: 2px;
+    accent-color: var(--purple);
+}
+
+.register-card .auth-switch {
+    margin-top: 17px;
+    font-size: 13px;
+}
+
+/* Registration responsive styles */
+
+@media (max-width: 500px) {
+    .register-card {
+        padding: 24px 22px;
+    }
+}
+
+@media (max-height: 700px) {
+    .register-page {
+        padding: 10px;
+    }
+
+    .register-card {
+        padding-top: 18px;
+        padding-bottom: 18px;
+    }
+
+    .register-logo {
+        margin-bottom: 10px;
+    }
+
+    .register-subtitle {
+        margin-bottom: 13px;
+    }
+
+    .register-card .form-group {
+        margin-bottom: 9px;
+    }
+}
+
+/* Registration responsive styles */
+
+@media (max-width: 500px) {
+    .register-card {
+        padding: 32px 24px;
+    }
+}
+
+
+/* Password visibility toggle */
+
+.password-field {
+    position: relative;
+    width: 100%;
+}
+
+.password-field input {
+    padding-right: 45px !important;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 13px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4px;
+}
+
+.password-toggle svg {
+    width: 20px;
+    height: 20px;
+}
+
+.password-toggle:hover {
+    color: var(--purple);
+}
