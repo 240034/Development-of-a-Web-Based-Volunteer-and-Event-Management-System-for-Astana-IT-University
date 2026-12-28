@@ -205,7 +205,7 @@ def edit_role(rid: int, b: Role, db: DB, user: Owner):
 def roles(eid: int, db: DB, user: User):
     event(db, eid, user)
     return db.execute(
-        """SELECT r.*,
+        """SELECT r.*, (SELECT remaining FROM role_places WHERE id=r.id) remaining,
     ARRAY(SELECT skill_id FROM role_skills WHERE role_id=r.id AND mandatory) required_skills,
     ARRAY(SELECT skill_id FROM role_skills WHERE role_id=r.id AND NOT mandatory) preferred_skills,
     ARRAY(SELECT interest_id FROM role_interests WHERE role_id=r.id) interest_ids
